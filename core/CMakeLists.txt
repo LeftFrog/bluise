@@ -9,8 +9,8 @@ find_package(Qt6 REQUIRED COMPONENTS Core)
 
 qt_standard_project_setup()
 
-add_library(bluise_core SHARED
-        include/bluise/core/Game.h
+add_library(bluise_core STATIC
+        src/Game.cpp
 )
 
 target_link_libraries(bluise_core PRIVATE Qt6::Core)
